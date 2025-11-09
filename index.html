@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Owen Simon - Personal Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-gray-100">
+    <!-- Navigation -->
+    <div id="nav-placeholder"></div>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 bg-grid-pattern opacity-5"></div>
+
+        <!-- Floating accent elements -->
+        <div class="absolute top-20 right-10 w-64 h-64 bg-cyan-500/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-6xl md:text-7xl font-bold text-gray-100 mb-6 leading-tight">
+                        <span class="text-cyan-400">Owen Simon</span>
+                    </h1>
+                    <p class="text-xl text-gray-400 mb-8 leading-relaxed font-light">
+                        Software dev by day, amateur astronomer by night
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="projects.html" class="bg-cyan-500 text-gray-900 px-6 py-3 hover:bg-cyan-400 transition font-medium neon-box inline-block">
+                            <span class="font-mono text-sm">~/projects</span>
+                        </a>
+                        <a href="astrophotography.html" class="bg-transparent text-purple-400 px-6 py-3 hover:bg-purple-500/10 transition font-medium border border-purple-400/50 inline-block">
+                            <span class="font-mono text-sm">~/stars</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Abstract visual element -->
+                <div class="hidden md:block relative">
+                    <div class="aspect-square relative">
+                        <div class="absolute inset-0 border border-cyan-500/20 rotate-45"></div>
+                        <div class="absolute inset-8 border border-purple-500/20 rotate-12"></div>
+                        <div class="absolute inset-16 border border-pink-500/20 -rotate-12"></div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bio integrated into hero -->
+            <div class="mt-32 max-w-4xl">
+                <div class="border-l-2 border-cyan-500/30 pl-8 space-y-6">
+                    <p class="text-gray-300 text-lg leading-relaxed">
+                       Insert Bio here 
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links Section - More fluid integration -->
+    <section class="py-32 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-xs tracking-widest text-cyan-400 mb-12 font-mono">My stuff</div>
+
+            <div class="grid md:grid-cols-2 gap-12 lg:gap-20">
+                <a href="projects.html" class="group block">
+                    <div class="mb-4 flex items-center gap-3">
+                        <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+                        </svg>
+                        <h3 class="text-3xl font-bold text-gray-100 group-hover:text-cyan-400 transition">Projects</h3>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Things I've built
+                    </p>
+                    <div class="text-cyan-400 font-mono text-sm group-hover:translate-x-2 transition-transform inline-block">
+                        Check it out →
+                    </div>
+                </a>
+
+                <a href="astrophotography.html" class="group block md:mt-20">
+                    <div class="mb-4 flex items-center gap-3">
+                        <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                        </svg>
+                        <h3 class="text-3xl font-bold text-gray-100 group-hover:text-purple-400 transition">Astrophotography</h3>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Lately I've been dabbling in astrophotography, trying to capture the wonders of the heavens.
+                    </p>
+                    <div class="text-purple-400 font-mono text-sm group-hover:translate-x-2 transition-transform inline-block">
+                        Take a look →
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="js/partials.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

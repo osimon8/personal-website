@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrophotography - Owen Simon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-900 text-gray-100">
+    <!-- Navigation -->
+    <div id="nav-placeholder"></div>
+
+    <!-- Header -->
+    <section class="py-20 md:py-32 relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-96 h-96 bg-purple-500/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-pink-500/5 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-gray-100 max-w-4xl leading-tight">
+                Light from Afar
+            </h1>
+            <p class="text-xl text-gray-400 max-w-2xl leading-relaxed font-light mb-12">
+                Photons that traveled millions of light-years to my telescope
+            </p>
+
+            <!-- Filter Tags -->
+            <div class="flex flex-wrap gap-3">
+                <button class="px-4 py-2 bg-purple-500/20 text-purple-300 border border-purple-500/30 hover:bg-purple-500/30 transition font-mono text-sm filter-btn" data-filter="all">
+                    *
+                </button>
+                <button class="px-4 py-2 bg-gray-800/50 text-gray-400 border border-gray-700 hover:border-purple-500/50 hover:text-purple-300 transition font-mono text-sm filter-btn" data-filter="galaxies">
+                    galaxies
+                </button>
+                <button class="px-4 py-2 bg-gray-800/50 text-gray-400 border border-gray-700 hover:border-purple-500/50 hover:text-purple-300 transition font-mono text-sm filter-btn" data-filter="nebulae">
+                    nebulae
+                </button>
+                <button class="px-4 py-2 bg-gray-800/50 text-gray-400 border border-gray-700 hover:border-purple-500/50 hover:text-purple-300 transition font-mono text-sm filter-btn" data-filter="planets">
+                    planets
+                </button>
+                <button class="px-4 py-2 bg-gray-800/50 text-gray-400 border border-gray-700 hover:border-purple-500/50 hover:text-purple-300 transition font-mono text-sm filter-btn" data-filter="clusters">
+                    clusters
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="pb-32 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="gallery">
+                <!-- Gallery Item 1 -->
+                <div class="gallery-item group relative cursor-pointer" data-category="galaxies">
+                    <div class="absolute -inset-0.5 bg-gradient-to-r from-purple-500 to-blue-500 rounded blur opacity-0 group-hover:opacity-30 transition"></div>
+                    <div class="relative">
+                        <div class="aspect-square bg-gradient-to-br from-purple-900 via-blue-900 to-indigo-900 relative overflow-hidden rounded-t">
+                            <div class="absolute inset-0 flex items-center justify-center text-gray-500 text-sm font-mono">
+                                [M31.fits]
+                            </div>
+                        </div>
+                        <div class="bg-gray-900/90 p-4 rounded-b border-x border-b border-purple-500/20">
+                            <div class="text-xs font-mono text-purple-400 mb-1">M31</div>
+                            <h3 class="font-bold text-lg mb-1 text-gray-100">Andromeda Galaxy</h3>
+                            <p class="text-gray-500 text-xs font-mono mb-3">2.5 Mly</p>
+                            <div class="flex flex-wrap gap-1">
+                                <span class="px-2 py-0.5 bg-purple-500/10 text-purple-400 text-xs font-mono">spiral</span>
+                                <span class="px-2 py-0.5 bg-blue-500/10 text-blue-400 text-xs font-mono">nearby</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-pink-500/30 hover:border-pink-400 overflow-hidden transition cursor-pointer group" data-category="nebulae">
+                    <div class="aspect-square bg-gradient-to-br from-red-900 via-pink-900 to-purple-900 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-300 text-sm">
+                            [Orion Nebula Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Orion Nebula (M42)</h3>
+                        <p class="text-gray-400 text-sm mb-2">1,344 light-years away</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-red-500/20 text-red-400 rounded text-xs border border-red-500/30">Nebula</span>
+                            <span class="px-2 py-1 bg-pink-500/20 text-pink-400 rounded text-xs border border-pink-500/30">Emission</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-orange-500/30 hover:border-orange-400 overflow-hidden transition cursor-pointer group" data-category="planets">
+                    <div class="aspect-square bg-gradient-to-br from-orange-800 via-orange-600 to-yellow-700 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-sm">
+                            [Jupiter Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Jupiter</h3>
+                        <p class="text-gray-400 text-sm mb-2">Gas giant with Great Red Spot</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-orange-500/20 text-orange-400 rounded text-xs border border-orange-500/30">Planet</span>
+                            <span class="px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded text-xs border border-yellow-500/30">Solar System</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-blue-500/30 hover:border-blue-400 overflow-hidden transition cursor-pointer group" data-category="galaxies">
+                    <div class="aspect-square bg-gradient-to-br from-blue-900 via-indigo-900 to-purple-900 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-300 text-sm">
+                            [Whirlpool Galaxy Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Whirlpool Galaxy (M51)</h3>
+                        <p class="text-gray-400 text-sm mb-2">23 million light-years away</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded text-xs border border-purple-500/30">Galaxy</span>
+                            <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded text-xs border border-blue-500/30">Spiral</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-cyan-500/30 hover:border-cyan-400 overflow-hidden transition cursor-pointer group" data-category="nebulae">
+                    <div class="aspect-square bg-gradient-to-br from-cyan-900 via-blue-800 to-indigo-900 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-300 text-sm">
+                            [Horsehead Nebula Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Horsehead Nebula</h3>
+                        <p class="text-gray-400 text-sm mb-2">1,375 light-years away</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-cyan-500/20 text-cyan-400 rounded text-xs border border-cyan-500/30">Nebula</span>
+                            <span class="px-2 py-1 bg-blue-500/20 text-blue-400 rounded text-xs border border-blue-500/30">Dark Nebula</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-yellow-500/30 hover:border-yellow-400 overflow-hidden transition cursor-pointer group" data-category="clusters">
+                    <div class="aspect-square bg-gradient-to-br from-yellow-700 via-orange-800 to-red-900 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-300 text-sm">
+                            [Pleiades Cluster Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Pleiades (M45)</h3>
+                        <p class="text-gray-400 text-sm mb-2">444 light-years away</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded text-xs border border-yellow-500/30">Star Cluster</span>
+                            <span class="px-2 py-1 bg-orange-500/20 text-orange-400 rounded text-xs border border-orange-500/30">Open Cluster</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 7 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-amber-500/30 hover:border-amber-400 overflow-hidden transition cursor-pointer group" data-category="planets">
+                    <div class="aspect-square bg-gradient-to-br from-yellow-600 via-yellow-500 to-amber-600 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-300 text-sm">
+                            [Saturn Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Saturn</h3>
+                        <p class="text-gray-400 text-sm mb-2">Ringed gas giant</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-orange-500/20 text-orange-400 rounded text-xs border border-orange-500/30">Planet</span>
+                            <span class="px-2 py-1 bg-yellow-500/20 text-yellow-400 rounded text-xs border border-yellow-500/30">Solar System</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 8 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-emerald-500/30 hover:border-emerald-400 overflow-hidden transition cursor-pointer group" data-category="nebulae">
+                    <div class="aspect-square bg-gradient-to-br from-green-900 via-teal-900 to-cyan-900 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-300 text-sm">
+                            [Eagle Nebula Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Eagle Nebula (M16)</h3>
+                        <p class="text-gray-400 text-sm mb-2">7,000 light-years away</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-green-500/20 text-green-400 rounded text-xs border border-green-500/30">Nebula</span>
+                            <span class="px-2 py-1 bg-teal-500/20 text-teal-400 rounded text-xs border border-teal-500/30">Star Forming</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 9 -->
+                <div class="gallery-item bg-gray-800 rounded-lg border border-fuchsia-500/30 hover:border-fuchsia-400 overflow-hidden transition cursor-pointer group" data-category="galaxies">
+                    <div class="aspect-square bg-gradient-to-br from-pink-900 via-purple-900 to-indigo-900 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center text-gray-300 text-sm">
+                            [Sombrero Galaxy Image]
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1 text-gray-100">Sombrero Galaxy (M104)</h3>
+                        <p class="text-gray-400 text-sm mb-2">29 million light-years away</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-purple-500/20 text-purple-400 rounded text-xs border border-purple-500/30">Galaxy</span>
+                            <span class="px-2 py-1 bg-pink-500/20 text-pink-400 rounded text-xs border border-pink-500/30">Unbarred Spiral</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal (for future implementation) -->
+    <div id="image-modal" class="hidden fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4">
+        <div class="max-w-5xl w-full">
+            <button id="close-modal" class="absolute top-4 right-4 text-white text-4xl hover:text-gray-300">×</button>
+            <div id="modal-content" class="text-white">
+                <!-- Modal content will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="js/partials.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
